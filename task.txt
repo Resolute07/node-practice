@@ -1,0 +1,11 @@
+REST API - json
+
+Get /api/users - List all the users 
+Get /api/users/1 = Get the user with id 1
+Get /api/users/2 = Get the user with id 2
+
+POST /api/users  - Create new user 
+
+PATCH /api/users/id = edit this user with id 1
+
+DELETE /api/users/1 = Delete the user with id 1 
